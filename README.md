@@ -1,14 +1,13 @@
-# Hi, I'm (your name) 👋
+# Hi, I'm Michael Cipriano 👋
 
-**(Your major) student · Future data analyst**
+**Finance student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
 (Your photo goes here.)
 
 ## About me
 
-<!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
-(Write two or three sentences about yourself: what you study, what you enjoy, and the job you would like one day.)
+<!-- Mission 1: My name is Michael Cipriano and I am a senior Finance major with a Fintech minor at the University of Delaware. I am originally from Staten Island, NY but am currently living in Jackson, New Jersey. I really enjoy working out, football, and poker.
 
 ## My skills
 
@@ -16,11 +15,11 @@
 
 | Skill | My level (1–5) |
 | --- | --- |
-| Excel | 3 |
-| Python | 1 |
+| Excel | 4 |
+| Python | 3 |
 | Data visualization | 2 |
-| Machine learning | 1 |
-| Presenting to a team | 3 |
+| Machine learning | 3 |
+| Presenting to a team | 4 |
 
 ## My projects
 

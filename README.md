@@ -10,7 +10,17 @@
 
 <!-- Mission 1: My name is Michael Cipriano and I am a senior Finance major with a Fintech minor at the University of Delaware. I am originally from Staten Island, NY but am currently living in Jackson, New Jersey. I really enjoy working out, football, and poker.
 
+## My skills
 
+<!-- Mission 1: change each number. 1 = just starting, 5 = expert. -->
+
+| Skill | My level (1–5) |
+| --- | --- |
+| Excel | 4 |
+| Python | 3 |
+| Data visualization | 2 |
+| Machine learning | 3 |
+| Presenting to a team | 4 |
 
 ## My projects
 

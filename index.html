@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Michael Cipriano's professional portfolio. Finance student with a minor in FinTech and an interest in data analytics.">
+    <title>Michael Cipriano | Professional Portfolio</title>
+
+    <style>
+        :root {
+            --navy: #142d40;
+            --teal: #397b80;
+            --background: #f4f7f9;
+            --white: #ffffff;
+            --text: #334155;
+            --muted: #64748b;
+            --border: #dce4ea;
+            --tag: #e8f1f2;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        a {
+            color: var(--teal);
+            text-decoration: none;
+        }
+
+        a:focus-visible {
+            outline: 3px solid var(--teal);
+            outline-offset: 5px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1050px;
+            margin: 0 auto;
+        }
+
+        /* Header and navigation */
+
+        header {
+            background: linear-gradient(135deg, #142d40, #244b5d);
+            color: var(--white);
+            padding-bottom: 65px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            gap: 20px;
+            flex-wrap: wrap;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .brand {
+            color: var(--white);
+            font-size: 1.15rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #dce8ef;
+            font-size: 0.9rem;
+            transition: color 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--white);
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 45px;
+            padding-top: 65px;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .eyebrow {
+            color: #a8d5d7;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        h1 {
+            font-size: clamp(2.4rem, 5vw, 3.8rem);
+            line-height: 1.15;
+            letter-spacing: -1.5px;
+            margin-bottom: 18px;
+        }
+
+        .headline {
+            color: #dce8ef;
+            font-size: 1.15rem;
+            max-width: 650px;
+        }
+
+        .profile-photo {
+            width: 210px;
+            height: 210px;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 50%;
+            border: 5px solid rgba(255, 255, 255, 0.25);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Main sections */
+
+        main {
+            padding: 45px 0 60px;
+        }
+
+        section {
+            margin-bottom: 48px;
+            scroll-margin-top: 25px;
+        }
+
+        h2 {
+            color: var(--navy);
+            font-size: 1.65rem;
+            letter-spacing: -0.5px;
+            margin-bottom: 22px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        h2::after {
+            content: "";
+            display: block;
+            width: 42px;
+            height: 3px;
+            background-color: var(--teal);
+            position: relative;
+            top: 14px;
+            border-radius: 3px;
+        }
+
+        h3 {
+            color: var(--navy);
+            font-size: 1.15rem;
+            line-height: 1.4;
+        }
+
+        .card {
+            background-color: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 26px;
+            margin-bottom: 16px;
+            box-shadow: 0 3px 12px rgba(20, 45, 64, 0.035);
+        }
+
+        .about-card {
+            font-size: 1.05rem;
+            line-height: 1.85;
+        }
+
+        .entry-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 8px 20px;
+            margin-bottom: 14px;
+        }
+
+        .role {
+            color: var(--teal);
+            font-weight: 600;
+            margin-top: 4px;
+        }
+
+        .location {
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+
+        .date {
+            color: var(--muted);
+            font-size: 0.85rem;
+            font-weight: 500;
+            background-color: var(--background);
+            border-radius: 6px;
+            padding: 5px 12px;
+        }
+
+        .details {
+            padding-left: 20px;
+        }
+
+        .details li {
+            margin-bottom: 6px;
+        }
+
+        .details li:last-child {
+            margin-bottom: 0;
+        }
+
+        .details li::marker {
+            color: var(--teal);
+        }
+
+        .subheading {
+            font-size: 1.2rem;
+            color: var(--navy);
+            margin: 30px 0 16px;
+        }
+
+        .education-details p {
+            margin-bottom: 5px;
+        }
+
+        .coursework {
+            margin-top: 14px;
+            padding-top: 14px;
+            border-top: 1px solid var(--border);
+            font-size: 0.95rem;
+        }
+
+        /* Skills */
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            list-style: none;
+        }
+
+        .skill-tag {
+            background-color: var(--tag);
+            color: #285b60;
+            border: 1px solid #d2e3e5;
+            border-radius: 7px;
+            padding: 9px 17px;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        /* Projects */
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        .project-card {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            background-color: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            min-height: 205px;
+            transition: transform 0.2s ease,
+                        box-shadow 0.2s ease,
+                        border-color 0.2s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--teal);
+            box-shadow: 0 8px 24px rgba(20, 45, 64, 0.09);
+        }
+
+        .project-number {
+            display: inline-block;
+            color: var(--teal);
+            background-color: var(--tag);
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            border-radius: 6px;
+            padding: 7px 12px;
+            margin-bottom: 18px;
+        }
+
+        .project-card h3 {
+            margin-bottom: 18px;
+        }
+
+        .project-link {
+            color: var(--teal);
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-top: auto;
+        }
+
+        /* Contact */
+
+        .contact-card {
+            text-align: center;
+            padding: 35px 24px;
+        }
+
+        .linkedin-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            background-color: var(--navy);
+            color: var(--white);
+            padding: 13px 25px;
+            border-radius: 7px;
+            font-weight: 600;
+            transition: background-color 0.2s ease;
+        }
+
+        .linkedin-button:hover {
+            background-color: var(--teal);
+        }
+
+        .linkedin-icon {
+            font-family: Arial, sans-serif;
+            font-weight: 700;
+            font-size: 1rem;
+            border: 1px solid var(--white);
+            border-radius: 3px;
+            padding: 0 4px;
+        }
+
+        footer {
+            background-color: var(--navy);
+            color: #cbd5e1;
+            text-align: center;
+            padding: 24px;
+            font-size: 0.85rem;
+        }
+
+        /* Responsive layout */
+
+        @media (max-width: 700px) {
+            header {
+                padding-bottom: 40px;
+            }
+
+            nav {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .nav-links {
+                justify-content: center;
+                gap: 10px 18px;
+            }
+
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+                gap: 28px;
+                padding-top: 40px;
+            }
+
+            .profile-photo {
+                width: 165px;
+                height: 165px;
+            }
+
+            .headline {
+                font-size: 1rem;
+            }
+
+            main {
+                padding-top: 30px;
+            }
+
+            section {
+                margin-bottom: 35px;
+            }
+
+            .card {
+                padding: 20px;
+            }
+
+            .entry-heading {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .project-card {
+                min-height: 180px;
+                padding: 22px;
+            }
+
+            .skills-list {
+                gap: 8px;
+            }
+
+            .skill-tag {
+                padding: 7px 12px;
+                font-size: 0.85rem;
+            }
+
+            h2 {
+                font-size: 1.45rem;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            * {
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+        <div class="container">
+            <nav aria-label="Main navigation">
+                <a href="#" class="brand">MC.</a>
+
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="hero">
+                <div class="hero-text">
+                    <p class="eyebrow">Professional Portfolio</p>
+
+                    <h1>Michael Cipriano</h1>
+
+                    <p class="headline">
+                        Finance Student | FinTech Minor | Aspiring Data Analyst
+                    </p>
+                </div>
+
+                <img
+                    class="profile-photo"
+                    src="https://github.com/user-attachments/assets/95df09ba-3b45-4f22-abc2-6c5979f92964"
+                    alt="Professional portrait of Michael Cipriano"
+                    width="210"
+                    height="210"
+                >
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- About Me -->
+
+        <section id="about">
+            <h2>About Me</h2>
+
+            <div class="card about-card">
+                <p>
+                    I am a Finance student at the University of Delaware's
+                    Lerner Business School, pursuing a minor in FinTech
+                    with an interest in a career in data analytics.
+                    My academic background in finance and accounting,
+                    combined with my proficiency in Microsoft Office,
+                    supports my analytical and problem-solving skills.
+                    Through professional experience and leadership roles,
+                    I have developed strong communication, teamwork,
+                    and financial recordkeeping skills.
+                </p>
+            </div>
+        </section>
+
+        <!-- Experience -->
+
+        <section id="experience">
+            <h2>Experience</h2>
+
+            <article class="card">
+                <div class="entry-heading">
+                    <div>
+                        <h3>Solo Bella Brick Oven Bistro</h3>
+                        <p class="role">Waiter / Food Runner</p>
+                        <p class="location">Jackson, NJ</p>
+                    </div>
+
+                    <span class="date">February 2021 – Present</span>
+                </div>
+
+                <ul class="details">
+                    <li>
+                        Provided high-quality customer service in a
+                        fast-paced dining environment while accurately
+                        processing orders and maintaining cleanliness.
+                    </li>
+                    <li>
+                        Trained new food runners and bussers in food
+                        delivery and table-clearing procedures.
+                    </li>
+                </ul>
+            </article>
+
+            <article class="card">
+                <div class="entry-heading">
+                    <div>
+                        <h3>Bar Anticipation</h3>
+                        <p class="role">Barback</p>
+                        <p class="location">Belmar, NJ</p>
+                    </div>
+
+                    <span class="date">January 2023 – July 2023</span>
+                </div>
+
+                <ul class="details">
+                    <li>
+                        Maintained beer, wine, and liquor inventory.
+                    </li>
+                    <li>
+                        Stocked bar and server stations and reordered
+                        necessary supplies.
+                    </li>
+                    <li>
+                        Prepared fruit garnishes for cocktails.
+                    </li>
+                </ul>
+            </article>
+
+            <article class="card">
+                <div class="entry-heading">
+                    <div>
+                        <h3>Mangia Brick Oven Pizza</h3>
+                        <p class="role">Busser</p>
+                        <p class="location">Jackson, NJ</p>
+                    </div>
+
+                    <span class="date">October 2019 – April 2020</span>
+                </div>
+
+                <ul class="details">
+                    <li>
+                        Maintained clean and organized dining areas.
+                    </li>
+                    <li>
+                        Assisted wait staff with food delivery and
+                        end-of-day cleaning.
+                    </li>
+                    <li>
+                        Interacted with customers to ensure satisfaction.
+                    </li>
+                </ul>
+            </article>
+
+            <h3 class="subheading">Leadership &amp; Activities</h3>
+
+            <article class="card">
+                <div class="entry-heading">
+                    <div>
+                        <h3>Delta Tau Delta</h3>
+                        <p class="role">
+                            Fraternity Member — Delta Upsilon Chapter
+                        </p>
+                        <p class="location">Newark, DE</p>
+                    </div>
+
+                    <span class="date">September 2023 – Present</span>
+                </div>
+
+                <ul class="details">
+                    <li>
+                        Developed teamwork, communication, and
+                        networking skills through active chapter
+                        involvement.
+                    </li>
+                </ul>
+            </article>
+
+            <article class="card">
+                <div class="entry-heading">
+                    <div>
+                        <h3>National Honor Society</h3>
+                        <p class="role">Treasurer</p>
+                        <p class="location">Jackson, NJ</p>
+                    </div>
+
+                    <span class="date">September 2022 – June 2023</span>
+                </div>
+
+                <ul class="details">
+                    <li>
+                        Managed and maintained accurate records of
+                        financial transactions.
+                    </li>
+                    <li>
+                        Demonstrated leadership and a dedicated work
+                        ethic through service opportunities.
+                    </li>
+                </ul>
+            </article>
+
+            <article class="card">
+                <div class="entry-heading">
+                    <div>
+                        <h3>Jackson Memorial Football Team</h3>
+                        <p class="role">Defensive Captain</p>
+                        <p class="location">Jackson, NJ</p>
+                    </div>
+
+                    <span class="date">July 2019 – November 2023</span>
+                </div>
+
+                <ul class="details">
+                    <li>
+                        Demonstrated leadership, composure, and
+                        effective communication in high-pressure
+                        situations.
+                    </li>
+                    <li>
+                        Served as a role model for younger teammates.
+                    </li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- Education -->
+
+        <section id="education">
+            <h2>Education</h2>
+
+            <article class="card">
+                <div class="entry-heading">
+                    <div>
+                        <h3>University of Delaware</h3>
+                        <p class="role">Lerner Business School</p>
+                        <p class="location">Newark, DE</p>
+                    </div>
+
+                    <span class="date">Expected May 2027</span>
+                </div>
+
+                <div class="education-details">
+                    <p><strong>Bachelor of Science</strong></p>
+                    <p>Major: Finance</p>
+                    <p>Minor: FinTech</p>
+                </div>
+
+                <div class="coursework">
+                    <strong>Relevant Coursework:</strong>
+                    <p>
+                        Principles of Finance, Intermediate Financial
+                        Management, and Accounting II.
+                    </p>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="entry-heading">
+                    <div>
+                        <h3>Jackson Memorial High School</h3>
+                        <p class="role">High School Diploma</p>
+                        <p class="location">Jackson, NJ</p>
+                    </div>
+
+                    <span class="date">June 2023</span>
+                </div>
+            </article>
+        </section>
+
+        <!-- Skills -->
+
+        <section id="skills">
+            <h2>Skills</h2>
+
+            <div class="card">
+                <ul class="skills-list">
+                    <li class="skill-tag">Microsoft Excel</li>
+                    <li class="skill-tag">Microsoft PowerPoint</li>
+                    <li class="skill-tag">Microsoft Word</li>
+                    <li class="skill-tag">Microsoft Access</li>
+                    <li class="skill-tag">Analytical Thinking</li>
+                    <li class="skill-tag">Problem-Solving</li>
+                    <li class="skill-tag">Financial Recordkeeping</li>
+                    <li class="skill-tag">Communication</li>
+                    <li class="skill-tag">Team Building</li>
+                    <li class="skill-tag">Leadership</li>
+                    <li class="skill-tag">Inventory Management</li>
+                    <li class="skill-tag">Networking</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- My Projects -->
+
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <!-- Project descriptions are omitted because the
+                 résumé does not provide project details. -->
+
+            <div class="projects-grid">
+
+                <a href="projects/project-1.html"
+                   class="project-card"
+                   aria-label="View my first project">
+
+                    <span class="project-number">PROJECT 01</span>
+
+                    <h3>My First Project</h3>
+
+                    <span class="project-link">
+                        View project &rarr;
+                    </span>
+                </a>
+
+                <a href="projects/project-2.html"
+                   class="project-card"
+                   aria-label="View my second project">
+
+                    <span class="project-number">PROJECT 02</span>
+
+                    <h3>My Second Project</h3>
+
+                    <span class="project-link">
+                        View project &rarr;
+                    </span>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Contact -->
+
+        <section id="contact">
+            <h2>Contact</h2>
+
+            <div class="card contact-card">
+                <a
+                    class="linkedin-button"
+                    href="https://www.linkedin.com/in/michael-cipriano-"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <span class="linkedin-icon" aria-hidden="true">in</span>
+                    Connect on LinkedIn
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Michael Cipriano</p>
+    </footer>
+
+</body>
+</html>
